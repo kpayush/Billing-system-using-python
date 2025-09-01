@@ -1,0 +1,49 @@
+	  Welcome to Laxmi Retail
+
+Bill Number:		2104
+Customer Name:		bill
+Phone Number:		12345667951
+Payment Method:		Net Banking
+Discount (%):		1
+
+======================================
+Product		QTY		Price
+======================================
+Product		QTY		Price
+======================================
+Product		QTY		Price
+======================================
+Product		QTY		Price
+======================================
+
+
+======================================
+Total Amount :			0
+Discount (2%):		-0.00
+--------------------------------------
+Amount Payable :		0.00
+
+======================================
+
+======================================
+Total Amount :			0
+Discount (2%):		-0.00
+--------------------------------------
+Amount Payable :		0.00
+
+======================================fanta		5		375
+fanta		5		375
+fanta		5		375
+namkeen		5		150
+
+
+======================================
+Total Amount :			1275
+Discount (1%):		-12.75
+--------------------------------------
+Amount Payable :		1262.25
+
+======================================
+
+Payment Method: Net Banking
+Discount Applied: 1%
